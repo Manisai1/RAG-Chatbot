@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables (VERY IMPORTANT)
+.env
+
+# Jupyter notebooks (optional but safer)
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vector DB / large files (IMPORTANT for your RAG project)
+data/vector_store/
+
+# Logs
+*.log
+
+.env
+venv/
+.venv/
+__pycache__/
+data/vector_store/
+*.pyc
